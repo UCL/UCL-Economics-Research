@@ -123,9 +123,10 @@ UID:econometrics-2026-12-08@economics.ucl.ac.uk
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/London:20261208T123000
 DTEND;TZID=Europe/London:20261208T133000
-SUMMARY:Davide Viviano
-DESCRIPTION:Harvard\nSpeaker: https://dviviano.github.io/\nSeminar series: 
- CeMMAP
+SUMMARY:Davide Viviano — Learning What to Learn: Experimental Design when
+  Combining Experimental with Observational Evidence
+DESCRIPTION:Harvard\nPaper: https://arxiv.org/abs/2510.23434\nSpeaker: http
+ s://dviviano.github.io/\nSeminar series: CeMMAP
 LOCATION:IFS seminar room
 STATUS:CONFIRMED
 SEQUENCE:0

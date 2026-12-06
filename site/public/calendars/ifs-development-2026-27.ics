@@ -150,8 +150,9 @@ UID:ifs-development-2026-12-10@economics.ucl.ac.uk
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/London:20261210T140000
 DTEND;TZID=Europe/London:20261210T150000
-SUMMARY:Raphaelle Soffe
-DESCRIPTION:Yale\nSeminar series: IFS/UCL/LSE Development Seminar
+SUMMARY:Ihsaan Bassier
+DESCRIPTION:University of Surrey\nSeminar series: IFS/UCL/LSE Development S
+ eminar
 LOCATION:IFS / online
 STATUS:CONFIRMED
 SEQUENCE:0

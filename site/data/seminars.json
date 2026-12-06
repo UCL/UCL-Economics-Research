@@ -989,17 +989,6 @@
     "location": "Drayton 321"
   },
   {
-    "id": "applied-economics-2026-12-07",
-    "series": "applied",
-    "date": "2026-12-07",
-    "speaker": "Arthur Laroche",
-    "institution": "",
-    "speakerUrl": "https://arthurlaroche.github.io/",
-    "status": "Scheduled",
-    "time": "14:00–15:30",
-    "location": "Archaeology 612"
-  },
-  {
     "id": "econometrics-2026-12-08",
     "series": "econometrics",
     "date": "2026-12-08",
@@ -1008,7 +997,9 @@
     "speakerUrl": "https://dviviano.github.io/",
     "status": "Scheduled",
     "time": "12:30–13:30",
-    "location": "IFS seminar room"
+    "location": "IFS seminar room",
+    "title": "Learning What to Learn: Experimental Design when Combining Experimental with Observational Evidence",
+    "paperUrl": "https://arxiv.org/abs/2510.23434"
   },
   {
     "id": "economic-theory-2026-12-08",
@@ -1031,7 +1022,8 @@
     "institution": "HEC Paris",
     "status": "Scheduled",
     "time": "16:00",
-    "location": "Drayton 321"
+    "location": "Drayton 321",
+    "title": "The Price of Exchange Data"
   },
   {
     "id": "ifs-seminars-2026-12-09",
@@ -1041,7 +1033,8 @@
     "institution": "University of California, Berkeley",
     "status": "TBA",
     "time": "12:15–1:30pm",
-    "location": "IFS / online"
+    "location": "IFS / online",
+    "title": "Senior Migration, Local Economic Development and Spatial Concentration"
   },
   {
     "id": "macroeconomics-2026-12-09",
@@ -1052,7 +1045,8 @@
     "signupUrl": "https://liveuclac-my.sharepoint.com/:x:/g/personal/uctpcou_ucl_ac_uk/IQBdMXEp7ODGTIn7cEsITkU1AX3nASCnoTRbDCRdVT4b50A?xsdata=MDV8MDJ8bC5uZXNoZWltQHVjbC5hYy51a3w1MmI5MDc4MzBkYjM0YzViOWMwODA4ZGYxYWYyOWM1N3wxZmFmODhmZWE5OTg0YzViOTNjOTIxMGExMWQ5YTVjMnwwfDB8NjM5MjU5MzAxNTEyNTgwNDE1fFVua25vd258VFdGcGJHWnNiM2Q4ZXlKRmJYQjBlVTFoY0draU9uUnlkV1VzSWxZaU9pSXdMakF1TURBd01DSXNJbEFpT2lKWGFXNHpNaUlzSWtGT0lqb2lUV0ZwYkNJc0lsZFVJam95ZlE9PXwwfHx8&sdata=ZmZCSzRZd243RFRXUzR1OWhGVHBldHBLQWNzOW9qRXUraWpVanh4MExqZz0%3d",
     "status": "Scheduled",
     "time": "13:00–14:30",
-    "location": "LG01 Euston Road 222"
+    "location": "LG01 Euston Road 222",
+    "title": "Who Talks? Disclosure and Price Inference in Production Networks"
   },
   {
     "id": "economic-theory-2026-12-09",
@@ -1084,8 +1078,8 @@
     "id": "ifs-development-2026-12-10",
     "series": "ifs-development",
     "date": "2026-12-10",
-    "speaker": "Raphaelle Soffe",
-    "institution": "Yale",
+    "speaker": "Ihsaan Bassier",
+    "institution": "University of Surrey",
     "status": "TBA",
     "time": "2:00–3:00pm",
     "location": "IFS / online"
@@ -1094,11 +1088,12 @@
     "id": "phd-seminar-2026-12-11",
     "series": "phd-seminar",
     "date": "2026-12-11",
-    "speaker": "Yikai Li",
+    "speaker": "Federico Pessina",
     "institution": "University College London",
     "status": "Scheduled",
     "time": "12:00–13:00",
-    "location": "Drayton 321"
+    "location": "Drayton 321",
+    "title": "Quantifying the Role of Distribution for Firm Size and Growth"
   },
   {
     "id": "econometrics-2026-12-15",
