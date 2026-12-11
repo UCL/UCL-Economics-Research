@@ -194,12 +194,21 @@ function parseAppliedPlanningSheet(text) {
   return rows;
 }
 
+// Flatten an ExcelJS cell value to plain text. Formatted text arrives as
+// { richText: [{ text }, ...] }, and a hyperlink's text may itself be rich text.
+function cellText(value) {
+  if (value == null) return '';
+  if (typeof value !== 'object' || value instanceof Date) return String(value);
+  if (Array.isArray(value.richText)) return value.richText.map((part) => part.text || '').join('');
+  if ('text' in value) return cellText(value.text);
+  if ('result' in value) return cellText(value.result);
+  return '';
+}
+
 function linkedCellValue(cell) {
   const value = cell.value;
-  if (value && typeof value === 'object' && 'text' in value) {
-    return { text: String(value.text || '').trim(), url: String(value.hyperlink || '').trim() };
-  }
-  return { text: String(value || '').trim(), url: String(cell.hyperlink || '').trim() };
+  const url = value && typeof value === 'object' && value.hyperlink ? value.hyperlink : cell.hyperlink;
+  return { text: cellText(value).trim(), url: String(url || '').trim() };
 }
 
 async function parseAppliedPlanningWorkbook(bytes, sheetName = '2026-27 schedule') {

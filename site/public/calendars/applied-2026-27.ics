@@ -232,9 +232,10 @@ UID:applied-economics-2026-12-17@economics.ucl.ac.uk
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/London:20261217T120000
 DTEND;TZID=Europe/London:20261217T131500
-SUMMARY:Charles Hodgson
-DESCRIPTION:Speaker: https://campuspress.yale.edu/hodgson/\nSeminar series:
-  Applied Economics
+SUMMARY:Charles Hodgson — Disclosure and the Pace of Drug Development
+DESCRIPTION:Paper: https://cowles.yale.edu/sites/default/files/2025-10/d246
+ 5.pdf\nSpeaker: https://campuspress.yale.edu/hodgson/\nSeminar series: App
+ lied Economics
 LOCATION:IFS seminar room
 STATUS:CONFIRMED
 SEQUENCE:0
@@ -326,8 +327,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:applied-economics-2027-05-20@economics.ucl.ac.uk
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/London:20270520T120000
-DTEND;TZID=Europe/London:20270520T131500
+DTSTART;TZID=Europe/London:20270520T113000
+DTEND;TZID=Europe/London:20270520T124500
 SUMMARY:Pierre Bodere
 DESCRIPTION:Speaker: https://pierrebodere.github.io/\nSeminar series: Appli
  ed Economics
