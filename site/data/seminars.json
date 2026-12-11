@@ -639,11 +639,11 @@
     "speaker": "Phil Haile",
     "institution": "",
     "speakerUrl": "https://sites.google.com/view/philhaile/home",
+    "title": "Selective Turnout, Voting Policy, and Partisan Bias: Evidence from Multi-Level Data",
+    "paperUrl": "https://www.nber.org/papers/w34149",
     "status": "Scheduled",
     "time": "12:00–13:30",
-    "location": "IFS seminar room",
-    "title": "Selective Turnout, Voting Policy, and Partisan Bias: Evidence from Multi-Level Data",
-    "paperUrl": "https://www.nber.org/papers/w34149"
+    "location": "IFS seminar room"
   },
   {
     "id": "ifs-development-2026-11-12",
@@ -1137,6 +1137,8 @@
     "speaker": "Charles Hodgson",
     "institution": "",
     "speakerUrl": "https://campuspress.yale.edu/hodgson/",
+    "title": "Disclosure and the Pace of Drug Development",
+    "paperUrl": "https://cowles.yale.edu/sites/default/files/2025-10/d2465.pdf",
     "signupUrl": "https://docs.google.com/spreadsheets/d/1ajj5o5ymknkQGVOdk7FFCd7SRi-SK5IFQ55NfcJGR8g/edit?gid=1940518058",
     "status": "Scheduled",
     "time": "12:00–13:15",
@@ -1545,7 +1547,7 @@
     "institution": "",
     "speakerUrl": "https://pierrebodere.github.io/",
     "status": "Scheduled",
-    "time": "12:00–13:15",
+    "time": "11:30–12:45",
     "location": "IFS seminar room"
   },
   {
